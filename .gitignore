@@ -1,0 +1,6 @@
+# Ignore the Firebase service account key file
+bubble-pop-legends-firebase-adminsdk-fbsvc-03982aca11.json
+
+# Optionally ignore environment files if used for secrets
+.env
+test.py
